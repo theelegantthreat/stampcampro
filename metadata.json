@@ -1,0 +1,6 @@
+{
+  "name": "TimestampCam",
+  "description": "Capture photos and permanently stamp them with date, time, GPS location, street address, and custom memos.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
